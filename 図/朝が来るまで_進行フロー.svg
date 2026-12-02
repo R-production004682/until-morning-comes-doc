@@ -21,33 +21,33 @@
     <g>
       <rect x="115" y="76" width="510" height="61" fill="#a20025" stroke="#6f0000"/>
       <text x="370" y="102.77" font-size="17" font-weight="700" fill="#ffffff">入居・大家と話す</text>
-      <text x="370" y="120.77" font-size="14" font-weight="400" fill="#fff2f4">大家の部屋番号を聞く</text>
+      <text x="370" y="120.77" font-size="14" font-weight="400" fill="#fff2f4">大家は203号室と聞く</text>
     </g>
     <g>
       <rect x="115" y="159" width="510" height="82" fill="#a20025" stroke="#6f0000"/>
       <text x="370" y="187.27" font-size="17" font-weight="700" fill="#ffffff">探索①　金木犀（重要残置物A）</text>
-      <text x="370" y="205.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物 約3個／大家が1〜2回来訪</text>
-      <text x="370" y="223.27" font-size="14" font-weight="400" fill="#fff2f4">金木犀の発見後はそのまま次の探索へ</text>
+      <text x="370" y="205.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物3点／大家が1〜2回来訪</text>
+      <text x="370" y="223.27" font-size="14" font-weight="400" fill="#fff2f4">1回目の来訪後に金木犀が出現</text>
     </g>
     <g>
       <rect x="115" y="263" width="510" height="82" fill="#a20025" stroke="#6f0000"/>
       <text x="370" y="291.27" font-size="17" font-weight="700" fill="#ffffff">探索②　賃貸契約書（重要残置物B）</text>
-      <text x="370" y="309.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物 約2個</text>
-      <text x="370" y="327.27" font-size="14" font-weight="400" fill="#fff2f4">契約書の取得後、別室でドアが不定期に閉まる</text>
+      <text x="370" y="309.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物2点</text>
+      <text x="370" y="327.27" font-size="14" font-weight="400" fill="#fff2f4">契約書を閉じて6〜10秒でLDK収納が閉鎖</text>
     </g>
     <g>
       <rect x="115" y="367" width="510" height="62" fill="#fdf0f3" stroke="#cc8b9b"/>
       <text x="370" y="394.27" font-size="17" font-weight="700" fill="#641a2b">大家が1回来訪する</text>
-      <text x="370" y="412.27" font-size="14" font-weight="400" fill="#682736">「何かあったら○○号室まで来てね」（部屋番号は赤字）</text>
+      <text x="370" y="412.27" font-size="14" font-weight="400" fill="#682736">「何かあったら203号室まで来てね」（部屋番号は赤字）</text>
     </g>
     <g>
       <rect x="115" y="451" width="510" height="62" fill="#a20025" stroke="#6f0000"/>
       <text x="370" y="478.27" font-size="17" font-weight="700" fill="#ffffff">探索③　メモリカード（重要残置物C）</text>
-      <text x="370" y="496.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物 約1個／カードはトイレのタンクにある</text>
+      <text x="370" y="496.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物1点／カードはトイレのタンク</text>
     </g>
     <g>
       <rect x="115" y="535" width="510" height="62" fill="#fdf0f3" stroke="#cc8b9b"/>
-      <text x="370" y="562.27" font-size="17" font-weight="700" fill="#641a2b">PCの写真で大家が犯人だと気づく</text>
+      <text x="370" y="562.27" font-size="17" font-weight="700" fill="#641a2b">PCの写真3枚目を閉じて正体が判明</text>
       <text x="370" y="580.27" font-size="14" font-weight="400" fill="#682736">BGMと部屋の雰囲気が大きく変わる</text>
     </g>
     <g>
@@ -58,8 +58,8 @@
     <g>
       <rect x="115" y="703" width="510" height="82" fill="#a20025" stroke="#6f0000"/>
       <text x="370" y="731.27" font-size="17" font-weight="700" fill="#ffffff">朝まで待つ</text>
-      <text x="370" y="749.27" font-size="14" font-weight="400" fill="#fff2f4">タイマーが朝に達するまで探索できる</text>
-      <text x="370" y="767.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物 1〜3個／ヒトコワ系の演出が中心</text>
+      <text x="370" y="749.27" font-size="14" font-weight="400" fill="#fff2f4">探索中の有効時間45秒で朝になる</text>
+      <text x="370" y="767.27" font-size="14" font-weight="400" fill="#fff2f4">通常の残置物3点／玄関外の音や人影</text>
     </g>
     <g>
       <rect x="115" y="807" width="510" height="62" fill="#fdf0f3" stroke="#cc8b9b"/>
@@ -68,8 +68,8 @@
     </g>
     <g>
       <polygon points="370,891 523,935 370,979 217,935" fill="#fff8fa" stroke="#a20025"/>
-      <text x="370" y="931.27" font-size="17" font-weight="700" fill="#641a2b">残置物の回収率で分岐</text>
-      <text x="370" y="949.27" font-size="13" font-weight="400" fill="#682736">True Endは90％前後が目安</text>
+      <text x="370" y="931.27" font-size="17" font-weight="700" fill="#641a2b">通常品の回収数で分岐</text>
+      <text x="370" y="949.27" font-size="13" font-weight="400" fill="#682736">通常9点中8点以上でTrue End</text>
     </g>
     <g>
       <rect x="91" y="1008" width="230" height="65" fill="#75102b" stroke="#6f0000"/>
@@ -79,10 +79,10 @@
     <g>
       <rect x="419" y="1008" width="230" height="65" fill="#75102b" stroke="#6f0000"/>
       <text x="534" y="1036.77" font-size="17" font-weight="700" fill="#ffffff">True End</text>
-      <text x="534" y="1054.77" font-size="14" font-weight="400" fill="#fff2f4">タイトル背景が変化</text>
+      <text x="534" y="1054.77" font-size="14" font-weight="400" fill="#fff2f4">朝のタイトル背景</text>
     </g>
     <g>
-      <text x="370" y="1112.15" font-size="15" font-weight="700" fill="#502634">両エンドとも、フェードアウトして時間をかけてタイトルへ</text>
+      <text x="370" y="1112.15" font-size="15" font-weight="700" fill="#502634">両エンドとも退出から3.50秒でタイトルへ</text>
       <text x="370" y="1130.15" font-size="14" font-weight="400" fill="#643e49">脱出の成否とその後はプレイヤーの想像に委ねる</text>
     </g>
   </g>
